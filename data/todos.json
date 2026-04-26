@@ -1,0 +1,8 @@
+{
+  "todos": [
+    { "id": 1, "text": "学习Vue.js框架", "completed": false, "createdAt": "2026-04-26T10:00:00.000Z" },
+    { "id": 2, "text": "开发待办事项应用", "completed": true, "createdAt": "2026-04-25T14:30:00.000Z" },
+    { "id": 3, "text": "实现数据持久化功能", "completed": false, "createdAt": "2026-04-26T09:00:00.000Z" }
+  ],
+  "nextId": 4
+}
